@@ -4,7 +4,7 @@
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `first name` | string | not null, index [first name, last name] |
+| `first name` | string | not null |
 | `last name` | string | not null |
 | `amount` | float | not null |
 | `username` | string | not null, unique, indexed |
@@ -12,7 +12,7 @@
 | `phone` | string | not null, unique |
 | `address` | string | not null |
 | `picture` | string | optional |
-
+- index [first name, last name]
 ## `Payments`
 | **column name** | **data type** | **details** | 
 |---|---|---|
@@ -62,30 +62,32 @@
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | id | bigint | not null, primary key |
-|  |||
-||||
-|||| 
+| user1_id | bigint | not null |
+| user2_id | bigint | not null |
+- index [user1_id, user2_id]
 
 ## `Likes`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | id | bigint | not null, primary key |
-||||
-||||
-||||
+| payment_id | bigint | not null, index |
+| user_id | bigint | not null, index |
+- index [user_id, payment_id]
 
 ## `Comments`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | id | bigint | not null, primary key |
-||||
-||||
-||||
+| payment_id | bigint | not null, index |
+| user_id | bigint | not null, index |
+| body | string | not null |
+- index [user_id, payment_id]
 
 ## `Notifications`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | id | bigint | not null, primary key |
-||||
-||||
-|||| 
+| body | string | not null |
+| user_id | bigint | not null |
+| type | string | not null |
+- type will help determine the action buttons 
