@@ -30,3 +30,5 @@ Paymo, a Venmo clone, is a payment service that allows users to transfer funds b
 
 - Displays the user's profile picture, username, and activity feed
 - Displays components of features home, search, notifications, incomplete, statements, settings, help, logout, and pay or request
+
+## 8. Production README (12/01/2021, 1 days)
