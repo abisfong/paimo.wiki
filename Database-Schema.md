@@ -92,4 +92,7 @@
 | body | string | not null |
 | user_id | bigint | not null |
 | type | string | not null |
+| data| string | optional |
 - type will help determine the action buttons 
+- data will be a json string
+  - for friend request notifications, data will have the user id of the requester
