@@ -49,6 +49,8 @@
 | number | integer | not null |
 | expiration | date | not null |
 | zip code | integer | not null |
+| type | string | not null, |
+- type: inclusion: { in: %w(debit credit) }
 
 ## `Bank Account`
 | **column name** | **data type** | **details** | 
