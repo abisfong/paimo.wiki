@@ -37,9 +37,11 @@
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | id | bigint | not null, primary key |
-| payment_id | bigint | not null |
+| entity_id | bigint | not null |
+| entity_type | string | not null |
 | user_id | bigint | not null, indexed |
 | username | string | not null |
+- entity: inclusion: { in: %w(payment comment) }
 
 ## `Card`
 | **column name** | **data type** | **details** | 
