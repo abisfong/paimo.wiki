@@ -65,22 +65,22 @@
       524: {
         paymentId: 524,
         count: 5,
-        userIds: Set { 42, 34, 58, 91, 77 }
+        userIds: Set([42, 34, 58, 91, 77])
       },
       145: {
         paymentId: 145,
         count: 3,
-        userIds: Set { 1, 3, 2 }
+        userIds: Set([1, 3, 2])
       }
     },
     comments: {
       662: {
         paymentId: 662,
-        userIds: Set { 16, 82, 34, 102 }
+        userIds: Set([16, 82, 34, 102])
       },
       231: {
         paymentId: 231,
-        userIds: Set { 723, 1 }
+        userIds: Set([723, 1])
       }
     },
     notifications: {
