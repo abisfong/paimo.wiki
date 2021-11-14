@@ -48,19 +48,6 @@
 - `requester_id` references the `Users` table
 - `requestee_id` references the `Users` table
 
-## `Mentions`
-| **column name** | **data type** | **details** | 
-|---|---|---|
-| `id` | bigint | not null, primary key |
-| `user_id` | bigint | not null, indexed |
-| `entity_id` | bigint | not null |
-| `entity_type` | string | not null |
-| `username` | string | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-- `entity_type`: inclusion: { in: %w(payment request comment) }
-- `user_id` references the `Users` table
-
 ## `Card`
 | **column name** | **data type** | **details** | 
 |---|---|---|
