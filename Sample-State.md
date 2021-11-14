@@ -49,7 +49,18 @@
         createdAt: 1293069231
       }
     },
-    friendIds: [ 2, 3 ],
+    friends: {
+      1022: {
+        id: 1022,
+        user1Id: 289,
+        user2Id: 487
+      },
+      1259: {
+        id: 1259,
+        user1Id: 289,
+        user2Id: 985
+      }
+    },
     likes: { 
       524: {
         paymentId: 524,
