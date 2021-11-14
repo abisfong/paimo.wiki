@@ -136,4 +136,4 @@
 - `user_id` references the users table
 - `type` will help determine the action buttons 
 - `data` will be a json string
-  - for friend request notifications, `data` will have the user id of the requester
+  - for friend request notifications, `data` will have the `user_id` of the requester
