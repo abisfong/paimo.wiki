@@ -81,7 +81,7 @@
       231: {
         paymentId: 231,
         userIds: Set { 723, 1 }
-      },
+      }
     },
     notifications: {
       34: {
