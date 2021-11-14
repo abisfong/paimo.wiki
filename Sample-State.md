@@ -21,7 +21,7 @@
     payments: {
       78: {
         id: 78,
-        payerId: 1
+        payerId: 1,
         payeeId: 3,
         amount: 64.21,
         body: "we do a bit of bamboozling",
@@ -30,7 +30,7 @@
       },
       145: {
         id: 145,
-        payerId: 3
+        payerId: 3,
         payeeId: 2,
         amount: 5,
         body: "burrito",
@@ -41,7 +41,7 @@
     requests: {
       96: {
         id: 96,
-        requesterId: 2
+        requesterId: 2,
         requesteeId: 1,
         amount: 25,
         body: "Hangout with @badbike",
@@ -53,12 +53,12 @@
     likes: { 
       524: {
         paymentId: 524,
-        count: 5
+        count: 5,
         userIds: Set { 42, 34, 58, 91, 77 }
       },
       145: {
         paymentId: 145,
-        count: 3
+        count: 3,
         userIds: Set { 1, 3, 2 }
       }
     },
@@ -76,7 +76,7 @@
       34: {
         id: 34,
         body: "RandomUser wants to be your friend",
-        type: "FriendRequest"
+        type: "FriendRequest",
         data: "{ userId: 293 }"
       }
     }
