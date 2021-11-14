@@ -58,7 +58,7 @@
 | `username` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `entity_type`: inclusion: { in: %w(payment comment) }
+- `entity_type`: inclusion: { in: %w(payment request comment) }
 - `user_id` references the `Users` table
 
 ## `Card`
