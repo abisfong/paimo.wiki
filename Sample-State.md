@@ -75,13 +75,17 @@
     },
     comments: {
       662: {
-        paymentId: 662,
-        userIds: Set([16, 82, 34, 102])
+        id: 662,
+        userId: 12,
+        paymentId: 567
+        body: "boof"
       },
-      231: {
-        paymentId: 231,
-        userIds: Set([723, 1])
-      }
+      432: {
+        id: 432,
+        userId: 1,
+        paymentId: 1235
+        body: "idk about this one 👀"
+      },
     },
     notifications: {
       34: {
