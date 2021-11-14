@@ -77,14 +77,16 @@
       662: {
         id: 662,
         userId: 12,
-        paymentId: 567
-        body: "boof"
+        paymentId: 567,
+        body: "boof",
+        createdAt: 1295069231
       },
       432: {
         id: 432,
         userId: 1,
-        paymentId: 1235
+        paymentId: 1235,
         body: "idk about this one 👀"
+        createdAt: 1297069231
       },
     },
     notifications: {
