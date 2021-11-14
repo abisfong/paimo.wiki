@@ -29,8 +29,8 @@
 | `updated_at` | datetime | not null |
 - index `payer_id`
 - index `payee_id`
-- `payer_id` references the users table
-- `payee_id` references the users table
+- `payer_id` references the `Users` table
+- `payee_id` references the `Users` table
 
 ## `Requests`
 | **column name** | **data type** | **details** | 
@@ -45,8 +45,8 @@
 | `updated_at` | datetime | not null |
 - index `requester_id`
 - index `requestee_id`
-- `requester_id` references the users table
-- `requestee_id` references the users table
+- `requester_id` references the `Users` table
+- `requestee_id` references the `Users` table
 
 ## `Mentions`
 | **column name** | **data type** | **details** | 
@@ -59,7 +59,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `entity_type`: inclusion: { in: %w(payment comment) }
-- `user_id` references the users table
+- `user_id` references the `Users` table
 
 ## `Card`
 | **column name** | **data type** | **details** | 
@@ -73,7 +73,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `type`: inclusion: { in: %w(debit credit) }
-- `user_id` references the users table
+- `user_id` references the `Users` table
 
 ## `Bank Account`
 | **column name** | **data type** | **details** | 
@@ -84,7 +84,7 @@
 | `routing` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `user_id` references the users table
+- `user_id` references the `Users` table
 
 ## `Friends`
 | **column name** | **data type** | **details** | 
@@ -95,8 +95,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user1_id`, `user2_id`]
-- `user1_id` references the users table
-- `user2_id` references the users table
+- `user1_id` references the `Users` table
+- `user2_id` references the `Users` table
 
 ## `Likes`
 | **column name** | **data type** | **details** | 
@@ -107,8 +107,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`]
-- `user_id` references the users table
-- `payment_id` references the payments table
+- `user_id` references the `Users` table
+- `payment_id` references the `Payments` table
 
 ## `Comments`
 | **column name** | **data type** | **details** | 
@@ -120,8 +120,8 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`]
-- `user_id` references the users table
-- `payment_id` references the payments table
+- `user_id` references the `Users` table
+- `payment_id` references the `Payments` table
 
 ## `Notifications`
 | **column name** | **data type** | **details** | 
@@ -133,7 +133,7 @@
 | `data`| string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `user_id` references the users table
+- `user_id` references the `Users` table
 - `type` will help determine the action buttons 
 - `data` will be a json string
   - for friend request notifications, `data` will have the `user_id` of the requester
