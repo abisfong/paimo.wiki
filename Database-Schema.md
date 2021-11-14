@@ -27,6 +27,10 @@
 | `sticker` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+- index payer_id
+- index payee_id
+- payer_id references the users table
+- payee_id references the users table
 
 ## `Requests`
 | **column name** | **data type** | **details** | 
@@ -39,18 +43,23 @@
 | `sticker` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+- index requester_id
+- index requestee_id
+- requester_id references the users table
+- requestee_id references the users table
 
 ## `Mentions`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
+| `user_id` | bigint | not null, indexed |
 | `entity_id` | bigint | not null |
 | `entity_type` | string | not null |
-| `user_id` | bigint | not null, indexed |
 | `username` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - entity: inclusion: { in: %w(payment comment) }
+- user_id references the users table
 
 ## `Card`
 | **column name** | **data type** | **details** | 
@@ -64,6 +73,7 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - type: inclusion: { in: %w(debit credit) }
+- user_id references the users table
 
 ## `Bank Account`
 | **column name** | **data type** | **details** | 
@@ -74,6 +84,7 @@
 | `routing` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+- user_id references the users table
 
 ## `Friends`
 | **column name** | **data type** | **details** | 
@@ -84,38 +95,45 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [user1_id, user2_id]
+- user1_id references the users table
+- user2_id references the users table
 
 ## `Likes`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `payment_id` | bigint | not null, index |
 | `user_id` | bigint | not null, index |
+| `payment_id` | bigint | not null, index |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [user_id, payment_id]
+- user_id references the users table
+- payment_id references the payments table
 
 ## `Comments`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `payment_id` | bigint | not null, index |
 | `user_id` | bigint | not null, index |
+| `payment_id` | bigint | not null, index |
 | `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [user_id, payment_id]
+- user_id references the users table
+- payment_id references the payments table
 
 ## `Notifications`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `body` | string | not null |
 | `user_id` | bigint | not null |
+| `body` | string | not null |
 | `type` | string | not null |
 | `data`| string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+- user_id references the users table
 - type will help determine the action buttons 
 - data will be a json string
   - for friend request notifications, data will have the user id of the requester
