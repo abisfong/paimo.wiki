@@ -4,8 +4,8 @@
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `first name` | string | not null |
-| `last name` | string | not null |
+| `first_name` | string | not null |
+| `last_name` | string | not null |
 | `amount` | float | not null |
 | `username` | string | not null, unique, indexed |
 | `email` | string | not null, unique | 
@@ -50,7 +50,7 @@
 | user_id | bigint | not null, indexed |
 | number | integer | not null |
 | expiration | date | not null |
-| zip code | integer | not null |
+| zipcode | integer | not null |
 | type | string | not null, |
 - type: inclusion: { in: %w(debit credit) }
 
