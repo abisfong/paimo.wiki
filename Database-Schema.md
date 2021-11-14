@@ -1,6 +1,6 @@
 # Paymo Schema
 
-## `Users`
+## `users`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -16,7 +16,7 @@
 | `updated_at` | datetime | not null |
 - index [`first_name`, `last_name`]
 
-## `Payments`
+## `payments`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -29,10 +29,10 @@
 | `updated_at` | datetime | not null |
 - index `payer_id`
 - index `payee_id`
-- `payer_id` references the `Users` table
-- `payee_id` references the `Users` table
+- `payer_id` references the `users` table
+- `payee_id` references the `users` table
 
-## `Requests`
+## `requests`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -45,10 +45,10 @@
 | `updated_at` | datetime | not null |
 - index `requester_id`
 - index `requestee_id`
-- `requester_id` references the `Users` table
-- `requestee_id` references the `Users` table
+- `requester_id` references the `users` table
+- `requestee_id` references the `users` table
 
-## `Card`
+## `cards`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -60,9 +60,9 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - `type`: inclusion: { in: %w(debit credit) }
-- `user_id` references the `Users` table
+- `user_id` references the `users` table
 
-## `Bank Account`
+## `bank_accounts`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -71,9 +71,9 @@
 | `routing` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `user_id` references the `Users` table
+- `user_id` references the `users` table
 
-## `Friends`
+## `friends`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -82,10 +82,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user1_id`, `user2_id`]
-- `user1_id` references the `Users` table
-- `user2_id` references the `Users` table
+- `user1_id` references the `users` table
+- `user2_id` references the `users` table
 
-## `Likes`
+## `likes`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -94,10 +94,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`]
-- `user_id` references the `Users` table
-- `payment_id` references the `Payments` table
+- `user_id` references the `users` table
+- `payment_id` references the `payments` table
 
-## `Comments`
+## `comments`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -107,10 +107,10 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`]
-- `user_id` references the `Users` table
-- `payment_id` references the `Payments` table
+- `user_id` references the `users` table
+- `payment_id` references the `payments` table
 
-## `Notifications`
+## `notifications`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
@@ -120,7 +120,7 @@
 | `data`| string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- `user_id` references the `Users` table
+- `user_id` references the `users` table
 - `type` will help determine the action buttons 
 - `data` will be a json string
   - for friend request notifications, `data` will have the `user_id` of the requester
