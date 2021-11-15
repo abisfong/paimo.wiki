@@ -16,7 +16,8 @@
         id: 3,
         name: "Bike Bad",
         username: "badbike"
-      }
+      },
+      allIds: { 1, 2, 3 }
     },
     payments: {
       78: {
@@ -36,7 +37,8 @@
         body: "burrito",
         sticker: "https://aws.amazon.com/username/burrito.gif",
         createdAt: 1292869231
-      }
+      },
+      allIds: { 78, 145 }
     },
     requests: {
       96: {
@@ -47,7 +49,8 @@
         body: "Hangout with @badbike",
         sticker: null,
         createdAt: 1293069231
-      }
+      },
+      allIds: { 96 }
     },
     friends: {
       1022: {
@@ -59,19 +62,21 @@
         id: 1259,
         user1Id: 289,
         user2Id: 985
-      }
+      },
+      allIds: { 1022, 1259 }
     },
     likes: { 
       524: {
-        paymentId: 524,
-        count: 5,
-        userIds: Set([42, 34, 58, 91, 77])
+        id: 524,
+        paymentId: 5,
+        userId: 245
       },
-      145: {
+      1230: {
+        id: 1230,
         paymentId: 145,
-        count: 3,
-        userIds: Set([1, 3, 2])
-      }
+        userId: 3
+      },
+      allIds: { 524, 1230 }
     },
     comments: {
       662: {
@@ -88,6 +93,7 @@
         body: "idk about this one 👀"
         createdAt: 1297069231
       },
+      allIds: { 662, 432 }
     },
     notifications: {
       34: {
@@ -95,7 +101,8 @@
         body: "RandomUser wants to be your friend",
         type: "FriendRequest",
         data: "{ userId: 293 }"
-      }
+      },
+      allIds: { 34 }
     }
   },
   ui: {
