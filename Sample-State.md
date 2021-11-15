@@ -17,7 +17,7 @@
         name: "Bike Bad",
         username: "badbike"
       },
-      allIds: { 1, 2, 3 }
+      allIds: [ 1, 2, 3 ]
     },
     payments: {
       78: {
@@ -38,7 +38,7 @@
         sticker: "https://aws.amazon.com/username/burrito.gif",
         createdAt: 1292869231
       },
-      allIds: { 78, 145 }
+      allIds: [ 78, 145 ]
     },
     requests: {
       96: {
@@ -50,7 +50,7 @@
         sticker: null,
         createdAt: 1293069231
       },
-      allIds: { 96 }
+      allIds: [ 96 ]
     },
     friends: {
       1022: {
@@ -63,7 +63,7 @@
         user1Id: 289,
         user2Id: 985
       },
-      allIds: { 1022, 1259 }
+      allIds: [ 1022, 1259 ]
     },
     likes: { 
       524: {
@@ -76,7 +76,7 @@
         paymentId: 145,
         userId: 3
       },
-      allIds: { 524, 1230 }
+      allIds: [ 524, 1230 ]
     },
     comments: {
       662: {
@@ -93,7 +93,7 @@
         body: "idk about this one 👀"
         createdAt: 1297069231
       },
-      allIds: { 662, 432 }
+      allIds: [ 662, 432 ]
     },
     notifications: {
       34: {
@@ -102,7 +102,7 @@
         type: "FriendRequest",
         data: "{ userId: 293 }"
       },
-      allIds: { 34 }
+      allIds: [ 34 ]
     }
   },
   ui: {
