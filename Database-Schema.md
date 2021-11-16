@@ -16,28 +16,13 @@
 | `updated_at` | datetime | not null |
 - index [`first_name`, `last_name`]
 
-## `payments`
+## `transactions`
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `payer_id` | bigint | not null, indexed |
-| `payee_id` | bigint | not null, indexed |
-| `amount` | float | not null |
-| `body` | string | not null |
-| `sticker` | string | optional |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-- index `payer_id`
-- index `payee_id`
-- `payer_id` references the `users` table
-- `payee_id` references the `users` table
-
-## `requests`
-| **column name** | **data type** | **details** | 
-|---|---|---|
-| `id` | bigint | not null, primary key |
-| `requester_id` | bigint | not null, indexed |
-| `requestee_id` | bigint | not null, indexed |
+| `transactor_id` | bigint | not null, indexed |
+| `transactee_id` | bigint | not null, indexed |
+| `type` | string | not null |
 | `amount` | float | not null |
 | `body` | string | not null |
 | `sticker` | string | optional |
@@ -45,8 +30,9 @@
 | `updated_at` | datetime | not null |
 - index `requester_id`
 - index `requestee_id`
-- `requester_id` references the `users` table
-- `requestee_id` references the `users` table
+- `transactor_id` references the `users` table
+- `transactee_id` references the `users` table
+- `type`: inclusion: { in: %w(payment request) }
 
 ## `cards`
 | **column name** | **data type** | **details** | 
