@@ -20,18 +20,18 @@
 | **column name** | **data type** | **details** | 
 |---|---|---|
 | `id` | bigint | not null, primary key |
-| `transactor_id` | bigint | not null, indexed |
-| `transactee_id` | bigint | not null, indexed |
+| `payer_id` | bigint | not null, indexed |
+| `payee_id` | bigint | not null, indexed |
 | `type` | string | not null |
 | `amount` | float | not null |
 | `body` | string | not null |
 | `sticker` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index `requester_id`
-- index `requestee_id`
-- `transactor_id` references the `users` table
-- `transactee_id` references the `users` table
+- index `payer_id`
+- index `payee_id`
+- `payer_id` references the `users` table
+- `payee_id` references the `users` table
 - `type`: inclusion: { in: %w(payment request) }
 
 ## `cards`
