@@ -24,23 +24,15 @@
 - `DELETE /api/session`
   - logout
 
-`payments`
-- `GET /api/payments` 
-  - returns information for a set of payments
-- `GET /api/payments/:id`
-  - returns information for a payment
-- `POST /api/payments`
-  - payment creation
-
-`requests`
-- `GET /api/requests` 
-  - returns information for a set of requests
-- `GET /api/requests/:id`
-  - returns information for a request
-- `POST /api/requests`
+`transaction`
+- `GET /api/transactions` 
+  - returns information for a set of transactions
+- `GET /api/transactions/:id`
+  - returns information for a transaction
+- `POST /api/transactions`
   - request creation
-- `DELETE /api/requests/:id`
-  - delete request
+- `DELETE /api/transactions/:id`
+  - delete transaction
 
 `cards`
 - `GET /api/cards/:id`
