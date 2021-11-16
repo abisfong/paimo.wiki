@@ -15,9 +15,9 @@ Paymo, a Venmo clone, is a payment service that allows users to transfer funds b
 
 ## 4. Transactions (11/24/2021, 2 days)
 
-- Logged in users can make & request payments
-- Logged in users can delete their requests
-- Logged in users can view a list of their payment activity
+- Users can make & request payments
+- Users can delete their requests
+- Users can view a list of their payment activity
 
 ## 5. Friends (11/26/2021, 1 day)
 
