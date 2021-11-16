@@ -1,0 +1,17 @@
+- When Logged Out
+  - `/`
+    - `Splash` (exact)
+    - `NavBar`
+  - `/login`
+    - SessionForm
+  - `/signup`
+    - SignupForm
+- When Logged In
+  - `/`
+    - `Dashboard`
+    - `Sidebar`
+    - `Feed`
+  - `/u/:id`
+    - `UserProfile`
+  - `/pay`
+    - `PayForm`
