@@ -62,7 +62,7 @@
 - index [`user_id`, `payment_id`], unique: true
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
-- `belongs-to payment`
+- `belongs-to transaction`
 - `belongs-to user`
 
 ## `comments`
@@ -78,7 +78,7 @@
 - index `payment_id`
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
-- `belongs-to payment`
+- `belongs-to transaction`
 - `belongs-to user`
 
 ## `notifications`
