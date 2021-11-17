@@ -9,12 +9,11 @@
 | `amount` | integer | not null |
 | `username` | string | not null, unique |
 | `email` | string | not null, unique | 
-| `phone` | string | not null, unique |
-| `address` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`first_name`, `last_name`]
 - index `username`
+- index `email`
 
 ## `transactions`
 | **column name** | **data type** | **details** | 
@@ -33,7 +32,6 @@
 - `payer_id` references the `users` table
 - `payee_id` references the `users` table
 - `type`: true is payment, false is request
-- `sticker` is an optional gif included in the body of a transaction
 
 ## `friends`
 | **column name** | **data type** | **details** | 
