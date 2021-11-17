@@ -51,6 +51,7 @@
 | `id` | bigint | not null, primary key |
 | `user_id` | bigint | not null, index |
 | `payment_id` | bigint | not null, index |
+| `pending` | boolean | not null, default: true |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`], unique: true
