@@ -8,16 +8,16 @@ Paymo, a Venmo clone, is a payment service that allows users to transfer funds b
 - Users can use a demo login to try the site
 - Users can't use any features without logging in (payments & feed activity)
 
-## 3. Payment Methods (11/22/20218, 2 days)
-
-- Users can link a bank account, credit/debit card (1 bank account required)
-- Users can delete their payment methods (must have 1 at all times)
-
-## 4. Transactions (11/24/2021, 2 days)
+## 3. Transactions (11/22/2021, 2 days)
 
 - Users can make & request payments
 - Users can delete their requests
 - Users can view a list of their payment activity
+
+## 4. Search (11/24/21 2 days)
+
+- Users can search for another user by name
+- Users can search for another user by username
 
 ## 5. Friends (11/26/2021, 1 day)
 
@@ -30,9 +30,4 @@ Paymo, a Venmo clone, is a payment service that allows users to transfer funds b
 - Users can look at a feed of their public and private payments
 - Users can look at a feed of their friend's public payment activity
 
-## 7. Dashboard (11/29/2021, 2 days)
-
-- Displays the user's profile picture, username, and activity feed
-- Displays components of features home, search, notifications, incomplete, statements, settings, help, logout, and pay or request
-
-## 8. Production README (12/01/2021, 1 day)
+## 7. Production README (11/29/2021, 1 day)
