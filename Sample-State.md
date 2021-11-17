@@ -19,7 +19,7 @@
       },
       allIds: [ 1, 2, 3 ]
     },
-    payments: {
+    transactions: {
       78: {
         id: 78,
         payerId: 1,
