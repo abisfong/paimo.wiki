@@ -24,7 +24,8 @@
         id: 78,
         payerId: 1,
         payeeId: 3,
-        amount: 64.21,
+        type: true,
+        amount: 6421,
         body: "we do a bit of bamboozling",
         sticker: null,
         createdAt: 1292869231
@@ -33,24 +34,23 @@
         id: 145,
         payerId: 3,
         payeeId: 2,
-        amount: 5,
+        type: true,
+        amount: 500,
         body: "burrito",
         sticker: "https://aws.amazon.com/username/burrito.gif",
         createdAt: 1292869231
       },
-      allIds: [ 78, 145 ]
-    },
-    requests: {
       96: {
         id: 96,
-        requesterId: 2,
-        requesteeId: 1,
+        payerId: 2,
+        payeeId: 1,
+        type: false,
         amount: 25,
         body: "Hangout with @badbike",
         sticker: null,
         createdAt: 1293069231
       },
-      allIds: [ 96 ]
+      allIds: [ 78, 96, 145 ]
     },
     friends: {
       1022: {
