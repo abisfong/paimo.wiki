@@ -35,31 +35,6 @@
 - `type`: true is payment, false is request
 - `sticker` is an optional gif included in the body of a transaction
 
-## `cards`
-| **column name** | **data type** | **details** | 
-|---|---|---|
-| `id` | bigint | not null, primary key |
-| `user_id` | bigint | not null, indexed |
-| `number` | integer | not null |
-| `expiration` | datetime | not null |
-| `zipcode` | integer | not null |
-| `type` | string | not null, |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-- `type`: inclusion: { in: %w(debit credit) }
-- `user_id` references the `users` table
-
-## `bank_accounts`
-| **column name** | **data type** | **details** | 
-|---|---|---|
-| `id` | bigint | not null, primary key |
-| `user_id` | bigint | not null, indexed |
-| `account` | integer | not null |
-| `routing` | integer | not null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-- `user_id` references the `users` table
-
 ## `friends`
 | **column name** | **data type** | **details** | 
 |---|---|---|
