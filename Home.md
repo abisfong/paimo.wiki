@@ -1,6 +1,6 @@
 Welcome to the Paymo Wiki!
 
-Paymo is a clone of Venmo. Make payments, add friends, and watch people's activity. Don't give me your bank/credit/debit account info. I'll use it :)
+Paymo is a clone of Venmo. Make payments, add friends, and watch people's activity.
 
 Take a look at the [Live Demo]
 
