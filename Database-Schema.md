@@ -6,15 +6,15 @@
 | `id` | bigint | not null, primary key |
 | `first_name` | string | not null |
 | `last_name` | string | not null |
-| `amount` | float | not null |
-| `username` | string | not null, unique, indexed |
+| `amount` | integer | not null |
+| `username` | string | not null, unique |
 | `email` | string | not null, unique | 
 | `phone` | string | not null, unique |
 | `address` | string | not null |
-| `picture` | string | optional |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`first_name`, `last_name`]
+- index `username`
 
 ## `transactions`
 | **column name** | **data type** | **details** | 
@@ -22,7 +22,7 @@
 | `id` | bigint | not null, primary key |
 | `payer_id` | bigint | not null, indexed |
 | `payee_id` | bigint | not null, indexed |
-| `type` | string | not null |
+| `type` | boolean | not null |
 | `amount` | float | not null |
 | `body` | string | not null |
 | `sticker` | string | optional |
@@ -32,7 +32,8 @@
 - index `payee_id`
 - `payer_id` references the `users` table
 - `payee_id` references the `users` table
-- `type`: inclusion: { in: %w(payment request) }
+- `type`: true is payment, false is request
+- `sticker` is an optional gif included in the body of a transaction
 
 ## `cards`
 | **column name** | **data type** | **details** | 
@@ -67,7 +68,7 @@
 | `user2_id` | bigint | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index [`user1_id`, `user2_id`]
+- index [`user1_id`, `user2_id`], unique: true
 - `user1_id` references the `users` table
 - `user2_id` references the `users` table
 
@@ -79,7 +80,7 @@
 | `payment_id` | bigint | not null, index |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index [`user_id`, `payment_id`]
+- index [`user_id`, `payment_id`], unique: true
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
 
@@ -92,7 +93,8 @@
 | `body` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
-- index [`user_id`, `payment_id`]
+- index `user_id` 
+- index `payment_id`
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
 
