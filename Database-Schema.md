@@ -14,6 +14,9 @@
 - index [`first_name`, `last_name`]
 - index `username`
 - index `email`
+- `has-many liked-transactions`
+- `has-many transactions`
+- `has-many notifications`
 
 ## `transactions`
 | **column name** | **data type** | **details** | 
@@ -32,6 +35,8 @@
 - `payer_id` references the `users` table
 - `payee_id` references the `users` table
 - `type`: true is payment, false is request
+- `has-many likes`
+- `has-many comments`
 
 ## `friends`
 | **column name** | **data type** | **details** | 
@@ -57,6 +62,8 @@
 - index [`user_id`, `payment_id`], unique: true
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
+- `belongs-to payment`
+- `belongs-to user`
 
 ## `comments`
 | **column name** | **data type** | **details** | 
@@ -71,6 +78,8 @@
 - index `payment_id`
 - `user_id` references the `users` table
 - `payment_id` references the `payments` table
+- `belongs-to payment`
+- `belongs-to user`
 
 ## `notifications`
 | **column name** | **data type** | **details** | 
@@ -86,3 +95,4 @@
 - `type` will help determine the action buttons 
 - `data` will be a json string
   - for friend request notifications, `data` will have the `user_id` of the requester
+- `belongs-to user`
