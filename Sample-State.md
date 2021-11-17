@@ -110,8 +110,9 @@
     modal: true/false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-    payment: ["Payment body cannot be blank"]
+    session: ["Incorrect username/password combination"],
+    payment: ["Payment body cannot be blank"],
+    comment: ["Comment body cannot be blank"]
   },
   sessions: { currentUserId: 1 }
 }
