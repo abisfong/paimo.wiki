@@ -83,6 +83,8 @@
 - `belongs-to transaction`
 - `belongs-to user`
 
+# BONUS
+
 ## `notifications`
 | **column name** | **data type** | **details** | 
 |---|---|---|
