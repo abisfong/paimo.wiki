@@ -16,8 +16,7 @@
         id: 3,
         name: "Bike Bad",
         username: "badbike"
-      },
-      allIds: [ 1, 2, 3 ]
+      }
     },
     transactions: {
       78: {
@@ -49,8 +48,7 @@
         body: "Hangout with @badbike",
         sticker: null,
         createdAt: 1293069231
-      },
-      allIds: [ 78, 96, 145 ]
+      }
     },
     friends: {
       1022: {
@@ -62,8 +60,7 @@
         id: 1259,
         user1Id: 289,
         user2Id: 985
-      },
-      allIds: [ 1022, 1259 ]
+      }
     },
     likes: { 
       524: {
@@ -75,8 +72,7 @@
         id: 1230,
         paymentId: 145,
         userId: 3
-      },
-      allIds: [ 524, 1230 ]
+      }
     },
     comments: {
       662: {
@@ -92,8 +88,7 @@
         paymentId: 1235,
         body: "idk about this one 👀"
         createdAt: 1297069231
-      },
-      allIds: [ 662, 432 ]
+      }
     },
     notifications: {
       34: {
@@ -101,8 +96,7 @@
         body: "RandomUser wants to be your friend",
         type: "FriendRequest",
         data: "{ userId: 293 }"
-      },
-      allIds: [ 34 ]
+      }
     }
   },
   ui: {
