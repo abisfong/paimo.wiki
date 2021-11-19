@@ -35,6 +35,8 @@
   - returns a set of friends for current user
 - `POST /api/friends`
   - friend relationship creation
+- `PATCH /api/friends`
+  - update friend relationship
 - `DELETE /api/requests/:id`
   - delete friend relationship
 
