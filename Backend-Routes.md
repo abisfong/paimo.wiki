@@ -25,8 +25,10 @@
 `transaction`
 - `GET /api/users/:userId/transactions`
   - returns transactions of the specified user
+  - logged in user must match `:userId`
 - `GET /api/users/:userId/friends/transactions`
   - returns transactions of friends of the specified user
+  - logged in user must match `:userId`
 - `POST /api/transactions`
   - transaction creation
 - `DELETE /api/transactions/:id`
