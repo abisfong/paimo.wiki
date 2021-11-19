@@ -48,6 +48,7 @@
 | `id` | bigint | not null, primary key |
 | `user1_id` | bigint | not null |
 | `user2_id` | bigint | not null |
+| `pending` | boolean | not null, default: true |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user1_id`, `user2_id`], unique: true
@@ -60,7 +61,6 @@
 | `id` | bigint | not null, primary key |
 | `user_id` | bigint | not null, index |
 | `payment_id` | bigint | not null, index |
-| `pending` | boolean | not null, default: true |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index [`user_id`, `payment_id`], unique: true
