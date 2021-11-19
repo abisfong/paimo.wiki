@@ -11,9 +11,21 @@
     - `Sidebar`
       - `ProfileSection`
       - `Menu`
-      - `TransactionButton`
+        - `SearchLink`
+        - `NotificationsLink` (BONUS)
+        - `StatementsLink`
+        - `SettingsLink`
+        - `LogoutButton`
+      - `TransactionFormLink`
     - `Footer`
     - `FeedContainer` (exact)
+  - /account
+    - `NavBar`
+    - `Sidebar`
+      - `Menu`
+        - `ProfileLink`
+        - `PrivacyLink`
+        - `StatementLink`
   - `/search`
     - `SearchBar`
     - `SearchIndex`
