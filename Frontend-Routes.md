@@ -2,6 +2,7 @@
   - `/`
     - `Splash` (exact)
     - `NavBar`
+      - `SplashLinks`
   - `/login`
     - SessionForm
   - `/signup`
@@ -19,18 +20,19 @@
       - `TransactionFormLink` (to='/pay')
     - `Footer`
     - `FeedContainer` (exact)
-  - /account/settings
+  - /settings
     - `NavBar`
+      - `SettingsLinks`
     - `Sidebar`
       - `Menu`
         - `ProfileLink`
         - `PrivacyLink`
         - `StatementLink`
-  - /account/settings/profile
+  - `/settings/profile`
     - `ProfileSettings`
-  - /account/settings/privacy
+  - `/settings/privacy`
    - `PrivacySettings`
-  - /account/statement
+  - `/settings/statement`
     - `StatementIndex`
       - `StatementItem`
   - `/search`
