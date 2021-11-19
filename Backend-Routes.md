@@ -17,7 +17,7 @@
   - user account deletion
 
 `session`
-- `POST /api/chirps` 
+- `POST /api/session` 
   - login
 - `DELETE /api/session`
   - logout
