@@ -49,9 +49,9 @@
   - unlike
 
 `comments`
-- `POST /api/likes`
+- `POST /api/comments`
   - comment creation
-- `DELETE /api/likes/:id`
+- `DELETE /api/comments/:id`
   - delete comment
 
 # BONUS
