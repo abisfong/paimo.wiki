@@ -23,20 +23,16 @@
   - logout
 
 `transaction`
-- `GET /api/users/:userId/transactions`
-  - returns transactions of the specified user
-  - logged in user must match `:userId`
-- `GET /api/users/:userId/friends/transactions`
-  - returns transactions of friends of the specified user
-  - logged in user must match `:userId`
+- `GET /api/transactions`
+  - returns a set of transactions
 - `POST /api/transactions`
   - transaction creation
 - `DELETE /api/transactions/:id`
   - delete transaction (only for request types)
 
 `friends`
-- `GET /api/users/:userId/friends`
-  - returns friends of the specified user
+- `GET /api/friends`
+  - returns a set of friends for current user
 - `POST /api/friends`
   - friend relationship creation
 - `DELETE /api/requests/:id`
