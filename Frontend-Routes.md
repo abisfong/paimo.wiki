@@ -17,7 +17,7 @@
   - `/search`
     - `SearchBar`
     - `SearchIndex`
-  - `/u/:id`
+  - `/u/:username`
     - `UserProfile`
     - `FeedContainer`
   - `/pay`
