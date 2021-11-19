@@ -11,21 +11,28 @@
     - `Sidebar`
       - `ProfileSection`
       - `Menu`
-        - `SearchLink`
-        - `NotificationsLink` (BONUS)
-        - `StatementsLink`
-        - `SettingsLink`
+        - `SearchLink` (to='/search')
+        - `NotificationsLink` (to='/account/settings/notifications')(BONUS)
+        - `StatementsLink` (to='/account/statement')
+        - `SettingsLink` (to='/account')
         - `LogoutButton`
-      - `TransactionFormLink`
+      - `TransactionFormLink` (to='/pay')
     - `Footer`
     - `FeedContainer` (exact)
-  - /account
+  - /account/settings
     - `NavBar`
     - `Sidebar`
       - `Menu`
         - `ProfileLink`
         - `PrivacyLink`
         - `StatementLink`
+  - /account/settings/profile
+    - `ProfileSettings`
+  - /account/settings/privacy
+   - `PrivacySettings`
+  - /account/statement
+    - `StatementIndex`
+      - `StatementItem`
   - `/search`
     - `SearchBar`
     - `SearchIndex`
