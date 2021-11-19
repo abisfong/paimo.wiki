@@ -8,10 +8,20 @@
     - SignupForm
 - When Logged In
   - `/`
-    - `Dashboard`
     - `Sidebar`
-    - `Feed`
+      - `ProfileSection`
+      - `Menu`
+      - `TransactionButton`
+    - `Footer`
+    - `FeedContainer` (exact)
+  - `/search`
+    - `SearchBar`
+    - `SearchIndex`
   - `/u/:id`
     - `UserProfile`
+    - `FeedContainer`
   - `/pay`
     - `PayForm`
+  - `/friends`
+    - `NavBar`
+    - `FriendsIndex`
