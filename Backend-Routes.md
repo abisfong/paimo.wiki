@@ -9,8 +9,6 @@
 - `GET /api/users` 
   - returns information for a set of users
   - can only be used for searches
-- `GET /api/users/:id` 
-  - returns information for a user
 - `POST /api/users`
   - user signup
 - `PATCH /api/users`
@@ -25,18 +23,18 @@
   - logout
 
 `transaction`
-- `GET /api/transactions` 
-  - returns information for a set of transactions
-- `GET /api/transactions/:id`
-  - returns information for a transaction
+- `GET /api/users/:userId/transactions`
+  - returns transactions of the specified user
+- `GET /api/users/:userId/friends/transactions`
+  - returns transactions of friends of the specified user
 - `POST /api/transactions`
-  - request creation
+  - transaction creation
 - `DELETE /api/transactions/:id`
-  - delete transaction
+  - delete transaction (only for request types)
 
 `friends`
-- `GET /api/friends?user_id=num` 
-  - returns information for a set of friend relationships
+- `GET /api/users/:userId/friends`
+  - returns friends of the specified user
 - `POST /api/friends`
   - friend relationship creation
 - `DELETE /api/requests/:id`
