@@ -34,60 +34,28 @@
 - `DELETE /api/transactions/:id`
   - delete transaction
 
-`cards`
-- `GET /api/cards/:id`
-  - returns information for a card
-  - signed in user must be owner of card
-- `POST /api/cards`
-  - card creation
-- `DELETE /api/cards/:id`
-  - delete card
-
-`bank_accounts`
-- `GET /api/cards/:id`
-  - returns information for a bank account
-  - signed in user must be owner of bank account
-- `POST /api/bank_accounts`
-  - bank account creation
-- `DELETE /api/bank_account/:id`
-  - delete bank account
-
 `friends`
-- `GET /api/friends` 
+- `GET /api/friends?user_id=num` 
   - returns information for a set of friend relationships
-- `GET /api/friends/:id`
-  - returns information for a friend relationship
 - `POST /api/friends`
   - friend relationship creation
 - `DELETE /api/requests/:id`
   - delete friend relationship
 
 `likes`
-- `GET /api/likes` 
-  - returns information for a set of likes
-- `GET /api/likes/:id`
-  - returns information for a like
 - `POST /api/likes`
   - like creation
 - `DELETE /api/likes/:id`
   - unlike
 
 `comments`
-- `GET /api/comments` 
-  - returns information for a set of comments
-- `GET /api/comments/:id`
-  - returns information for a comment
 - `POST /api/likes`
   - comment creation
 - `DELETE /api/likes/:id`
   - delete comment
 
+# BONUS
+
 `notifications`
-- `GET /api/notifications` 
-  - returns information for a set of notifications
-- `GET /api/notifications/:id`
-  - returns information for a notification
-- `POST /api/likes`
-  - notification creation
-- `DELETE /api/likes/:id`
+- `DELETE /api/notifications/:id`
   - delete notification
