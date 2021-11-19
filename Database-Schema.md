@@ -30,6 +30,7 @@
 | `amount` | float | not null |
 | `body` | string | not null |
 | `sticker` | string | optional |
+| `privacy` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 - index `payer_id`
@@ -37,6 +38,7 @@
 - `payer_id` references the `users` table
 - `payee_id` references the `users` table
 - `type`: true is payment, false is request
+- `privacy` inclusion: { in: %w(public private friends) }
 - `has-many likes`
 - `has-many comments`
 
