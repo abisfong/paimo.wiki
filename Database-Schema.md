@@ -26,7 +26,6 @@
 | `id` | bigint | not null, primary key |
 | `payer_id` | bigint | not null, indexed |
 | `payee_id` | bigint | not null, indexed |
-| `type` | boolean | not null |
 | `amount` | float | not null |
 | `body` | string | not null |
 | `sticker` | string | optional |
