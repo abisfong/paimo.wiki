@@ -27,7 +27,7 @@
 | `payer_id` | bigint | not null, indexed |
 | `payee_id` | bigint | not null, indexed |
 | `amount` | float | not null |
-| `body` | string | not null |
+| `note` | string | not null |
 | `sticker` | string | optional |
 | `privacy` | string | not null |
 | `created_at` | datetime | not null |
